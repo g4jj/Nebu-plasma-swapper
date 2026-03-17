@@ -19,8 +19,8 @@ from telegram.ext import (
 )
 
 # ================= CONFIG =================
-BOT_TOKEN = "8513977107:AAEXbc3OQ0Nts8Tsa67WMgOH-RnDIp2-Cbg"
-RAW_TICKET = "19589545,5250771988944878795-29,GIZCSt0c07/7yYWJ4k4WCwfX7eUfYcAZGak/+FU9YdnKEWe+tIPHa5/Wop0+skyMBKKCtASuj4vZynw0HJPmBDNtHQQHc/8dnsJSus6aU7SihX40VggqDEsTNmf1B8GB/MUgmtcqae7Afd+/XCi8M9x80SgAuOIeulF6zueUatM="
+BOT_TOKEN = "your_bot_token_here"
+RAW_TICKET = "your_acc_ticket_here"
 
 API_BASE = "https://www.simplicialsoftware.com/api/account"
 VERSION = "1313"
